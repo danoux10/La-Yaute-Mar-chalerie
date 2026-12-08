@@ -1,0 +1,12 @@
+# La Yaute Maréchalerie
+
+> Maréchalerie itinérante de Cindy Piccot Ladrey (CAP maréchal-ferrant) : parage des chevaux, ânes et mulets en Haute-Savoie, Savoie et dans l’Ain, au départ de Viuz-en-Sallaz (74250). Tarif sur devis, déplacement compris.
+
+Contact : 06 37 74 33 80 · piccot.cindy@gmail.com
+
+## Pages
+
+- [Accueil](https://layautemarechalerie.fr/): présentation, prestations, à propos, zone d’intervention et contact
+- [Accueil en Markdown](https://layautemarechalerie.fr/index.md): même contenu, format texte
+- [Mentions légales](https://layautemarechalerie.fr/pages/mentions-legales.html)
+- [Politique de confidentialité](https://layautemarechalerie.fr/pages/confidentialiter.html)

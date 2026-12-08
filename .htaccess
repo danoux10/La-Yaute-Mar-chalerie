@@ -1,2 +1,5 @@
 DirectoryIndex disabled
 DirectoryIndex index.html index.php
+
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
